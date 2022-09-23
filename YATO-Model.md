@@ -1,0 +1,1 @@
+Various functions of YATO model can be called to perform training, decoding and visualization of the sequence labeling and sequence classification tasks.
